@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>命盘职业顾问 Career Command Center · 作品集案例</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ 第 1 页 · 封面 ============ -->
+<section class="page cover" id="p1">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="cover-grid">
+      <div class="cover-left">
+        <h1 class="cover-title">命盘职业顾问<br><span class="cover-en">Career Command Center</span></h1>
+        <p class="cover-sub">用命盘生成职业方向假设，用真实岗位和简历证据验证求职决策</p>
+        <p class="cover-desc">一个面向应届生与 1-3 年求职者的 AI 职业指挥中心：从认识自己、确认方向、核验岗位，到生成投递先行语和沉淀求职知识。</p>
+
+        <div class="cover-meta">
+          <div class="meta-item"><span class="meta-label">我的角色</span><span class="meta-value">产品设计 · 需求拆解 · AI 协作开发 · 验证迭代</span></div>
+          <div class="meta-item"><span class="meta-label">项目类型</span><span class="meta-value">个人产品案例 · 本地可运行原型</span></div>
+          <div class="meta-item"><span class="meta-label">技术栈</span><span class="meta-value">Python · Flask · SQLite · 原生前端 · DeepSeek API</span></div>
+        </div>
+
+        <div class="tag-cloud">
+          <span class="tag">AI 产品设计</span><span class="tag">职业规划</span><span class="tag">求职投递</span>
+          <span class="tag">真实岗位核验</span><span class="tag">简历匹配</span><span class="tag">知识库</span>
+          <span class="tag">多用户隔离</span><span class="tag">Prompt Engineering</span>
+        </div>
+      </div>
+
+      <div class="cover-right">
+        <figure class="shot shot-main">
+          <img src="assets/screenshots/00-overview.png" alt="今日总览仪表盘">
+          <figcaption class="shot-note">今日总览：命盘摘要 · 每日运势 · 求职节奏</figcaption>
+        </figure>
+        <div class="cover-badges">
+          <span class="badge badge-jade">命盘为基</span>
+          <span class="badge badge-jade">岗位为据</span>
+          <span class="badge badge-gold">证据驱动</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">01 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ============ 第 2 页 · 问题洞察与产品假设 ============ -->
+<section class="page" id="p2">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="sec-head">
+      <span class="eyebrow">问题洞察 · 产品假设</span>
+      <h2>求职产品解决了「岗位很多」，但没有解决「哪个适合我」</h2>
+    </div>
+
+    <div class="p2-grid">
+      <div class="p2-problems">
+        <h3>我观察到的四个问题</h3>
+        <ol class="problem-list">
+          <li><strong>岗位数量多，但质量不稳定</strong>——推荐更像列表，不是决策依据。</li>
+          <li><strong>推荐依赖浏览 / 投递行为</strong>——不理解求职者的特质与方向。</li>
+          <li><strong>应届生缺少方向感</strong>——投递变成「广撒网」。</li>
+          <li><strong>简历、JD、面试、投递记录彼此割裂</strong>——每个环节都是孤岛。</li>
+        </ol>
+      </div>
+
+      <div class="p2-flow">
+        <h3>我的产品假设：一个三段式验证闭环</h3>
+        <div class="flow-step"><span class="flow-num">01</span><div><strong>命盘画像</strong><p>把个人特质结构化（四柱 / 日主 / 用神）</p></div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="flow-num">02</span><div><strong>方向假设</strong><p>生成可编辑的岗位关键词与目标公司</p></div></div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-step"><span class="flow-num">03</span><div><strong>证据验证</strong><p>用真实 JD、来源链接、简历匹配、时效过滤判断是否值得投</p></div></div>
+      </div>
+
+      <div class="p2-principles">
+        <h3>四条设计原则</h3>
+        <ul class="principle-list">
+          <li><span class="dot dot-jade"></span><strong>方向是假设</strong>——命盘不替用户做决定</li>
+          <li><span class="dot dot-jade"></span><strong>岗位是证据</strong>——来源与 JD 决定可信度</li>
+          <li><span class="dot dot-gold"></span><strong>AI 做分析，不编造经历</strong>——没有简历就禁止推断</li>
+          <li><span class="dot dot-gold"></span><strong>宁可岗位少，也要来源真实</strong></li>
+        </ul>
+        <blockquote class="quote">我没有把命盘当作「决定论」，而是把它设计成一个有话题性、可解释的用户画像入口；真正决定岗位是否值得投的，是岗位来源、JD 内容、简历匹配和用户自己的选择。</blockquote>
+      </div>
+    </div>
+
+    <figure class="shot shot-side">
+      <img src="assets/screenshots/02-profile.png" alt="八字职业画像 - 方向假设可校准">
+      <figcaption class="shot-note">方向假设是用户可见、可校准的产品模块：命盘推荐 + 简历偏好 + 用户自定义</figcaption>
+    </figure>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">02 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ============ 第 3 页 · 产品流程与信息架构 ============ -->
+<section class="page" id="p3">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="sec-head">
+      <span class="eyebrow">产品流程 · 信息架构</span>
+      <h2>从建立画像到投递复盘：一条完整的 AI 求职闭环</h2>
+    </div>
+
+    <div class="p3-grid">
+      <div class="p3-timeline">
+        <h3>六步主流程</h3>
+        <ol class="flow-timeline">
+          <li><span class="tl-num">1</span><div><strong>建立命盘</strong><p>填写出生信息，生成四柱 / 日主 / 用神 / 忌神</p></div></li>
+          <li><span class="tl-num">2</span><div><strong>上传简历</strong><p>提取经历、技能，AI 深度拆解方向偏好</p></div></li>
+          <li><span class="tl-num">3</span><div><strong>校准方向</strong><p>命盘推荐 + 简历偏好 + 用户自定义，共同决定搜索范围</p></div></li>
+          <li><span class="tl-num">4</span><div><strong>核验岗位</strong><p>实时检索实习僧 / BOSS 直聘，逐条核验详情页、标题、公司、JD、截止日期</p></div></li>
+          <li><span class="tl-num">5</span><div><strong>深度分析</strong><p>JD 与证据分即时展示，AI 分析异步生成优势 / 风险 / 面试策略 / 招呼语</p></div></li>
+          <li><span class="tl-num">6</span><div><strong>投递沉淀</strong><p>标记已投递、保存记录，对话与简历信息沉淀进知识库</p></div></li>
+        </ol>
+      </div>
+
+      <div class="p3-side">
+        <div class="p3-shots">
+          <figure class="shot"><img src="assets/screenshots/01-birth.png" alt="建立信息"><figcaption class="shot-note">建立命盘</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/03-jobs.png" alt="岗位列表"><figcaption class="shot-note">岗位雷达</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/04-job-detail.png" alt="岗位详情"><figcaption class="shot-note">深度分析</figcaption></figure>
+        </div>
+        <div class="ia-card">
+          <h3>信息架构：五个模块，一个闭环</h3>
+          <div class="ia-map">
+            <span class="ia-node">今日总览</span><span class="ia-node">八字职业画像</span><span class="ia-node">岗位雷达</span><span class="ia-node">投递管理</span><span class="ia-node">天职顾问 / 知识库</span>
+          </div>
+          <p class="ia-note">画像提供方向关键词 · 岗位雷达提供真实证据 · 简历提供经历证据 · AI 顾问提供分析与行动建议 · 知识库沉淀长期上下文</p>
+          <blockquote class="quote small">我没有让 AI 直接替用户决定岗位，而是设计了「方向关键词」作为中间物——命盘、简历、用户自定义都可以影响关键词，但最终搜索范围由用户确认。</blockquote>
+        </div>
+      </div>
+    </div>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">03 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ============ 第 4 页 · 核心产品决策 ============ -->
+<section class="page" id="p4">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="sec-head">
+      <span class="eyebrow">核心产品决策</span>
+      <h2>关键决策：让玄学产品也能讲证据</h2>
+    </div>
+
+    <div class="p4-grid">
+      <article class="decision-card">
+        <span class="dc-tag">决策 1 · 真实性</span>
+        <h3>岗位来源必须可核验</h3>
+        <p class="dc-q">原问题：平台搜出来一堆岗位，链接可能失效，投了没反应。</p>
+        <p class="dc-a">我的判断：用户可见岗位只显示已核验的原始详情页；无法核验的平台只标注「关键词搜索」，不包装成直达投递；刷新岗位采用增量 upsert，保留收藏与已投递状态。</p>
+        <figure class="shot"><img src="assets/screenshots/03-jobs.png" alt="岗位列表 - 已核验来源"><figcaption class="shot-note">已核验来源标注 · 时效过滤 · 增量更新</figcaption></figure>
+      </article>
+
+      <article class="decision-card">
+        <span class="dc-tag">决策 2 · 可信度</span>
+        <h3>评分从「命盘分」升级为「证据分」</h3>
+        <p class="dc-q">原问题：早期只靠命盘评分，不可验证，用户会问「凭什么」。</p>
+        <p class="dc-a">我的判断：统一为 evidence_score——方向匹配、简历证据、来源核验、时效、城市与命盘子项共同构成；列表与详情页同一口径，用户不会看到两个分数。</p>
+        <div class="score-ring">
+          <div class="ring"><strong>evidence_score</strong></div>
+          <ul>
+            <li>真实来源</li><li>JD 匹配</li><li>简历证据</li><li>时效</li><li>命盘子项</li><li>用户偏好</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="decision-card">
+        <span class="dc-tag">决策 3 · 体验效率</span>
+        <h3>岗位详情拆成「即时 + 异步」两层</h3>
+        <p class="dc-q">原问题：AI 分析要 3-10 秒，点开岗位就白屏等待。</p>
+        <p class="dc-a">我的判断：JD、来源、证据分先即时显示；AI 深度分析后台加载。先给确定信息，再补生成式分析——这是体验效率的取舍。</p>
+        <figure class="shot"><img src="assets/screenshots/04-job-detail.png" alt="岗位详情 - 即时层与异步层"><figcaption class="shot-note">即时层：JD / 来源 / 证据分 · 异步层：AI 总结 / 风险 / 招呼语</figcaption></figure>
+      </article>
+
+      <article class="decision-card">
+        <span class="dc-tag">决策 4 · 用户资产</span>
+        <h3>知识库不是后台数据库，而是用户可见资产</h3>
+        <p class="dc-q">原问题：AI 沉淀的知识用户看不见，也无法干预。</p>
+        <p class="dc-a">我的判断：对话、简历、岗位洞察都沉淀成知识，用户可浏览、分类、删除；换简历时旧档案归档、新档案生效，避免过期信息污染 AI 上下文。</p>
+        <figure class="shot"><img src="assets/screenshots/06-knowledge.png" alt="知识库 - 我的专属知识沉淀"><figcaption class="shot-note">我的专属知识沉淀 · 分类管理 · 用户可删</figcaption></figure>
+      </article>
+    </div>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">04 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ============ 第 5 页 · AI 协作方法与边界 ============ -->
+<section class="page" id="p5">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="sec-head">
+      <span class="eyebrow">AI 协作方法 · 边界控制</span>
+      <h2>我的 AI 协作方式：人定方向，AI 做结构化执行与验证</h2>
+    </div>
+
+    <div class="p5-grid">
+      <div class="p5-flow">
+        <h3>人机协作流程</h3>
+        <div class="collab-flow">
+          <span class="cf-step">需求</span><span class="cf-arrow">→</span>
+          <span class="cf-step">计划</span><span class="cf-arrow">→</span>
+          <span class="cf-step">实现</span><span class="cf-arrow">→</span>
+          <span class="cf-step">验证</span><span class="cf-arrow">→</span>
+          <span class="cf-step">审查</span><span class="cf-arrow">→</span>
+          <span class="cf-step">迭代</span>
+        </div>
+        <table class="division-table">
+          <thead><tr><th>环节</th><th>我负责</th><th>AI 协助</th></tr></thead>
+          <tbody>
+            <tr><td>问题定义</td><td>判断求职信息不对称，确定「假设 + 证据」路线</td><td>整理用户旅程与功能拆解</td></tr>
+            <tr><td>产品边界</td><td>命盘只能做假设、岗位必须可追溯、无简历禁止推断</td><td>写 prompt 规则与降级逻辑</td></tr>
+            <tr><td>功能实现</td><td>确定优先级、验收标准、体验取舍</td><td>生成 / 修改 Flask、JS、CSS、测试脚本</td></tr>
+            <tr><td>AI 能力</td><td>决定哪些场景适合 AI，哪些必须用规则或真实数据</td><td>输出结构化 JSON、岗位分析、简历拆解</td></tr>
+            <tr><td>验证迭代</td><td>判断结果是否真实、有用、不过度承诺</td><td>跑测试、代码审查、安全审查、回归</td></tr>
+          </tbody>
+        </table>
+        <blockquote class="quote small">这个项目不是「AI 帮我写了一个产品」，而是我把 AI 当成一个可被约束、可被验证、会降级的协作伙伴。我的核心工作是决定问题、边界和取舍；AI 负责提高执行密度，但不能替代事实判断。</blockquote>
+      </div>
+
+      <div class="p5-right">
+        <div class="method-card">
+          <h3>五项 AI 工程化方法</h3>
+          <ol class="method-list">
+            <li><strong>严格 JSON 输出</strong>——画像推荐、简历拆解、岗位分析全部结构化，失败回退规则引擎</li>
+            <li><strong>提示词边界</strong>——没有简历不推断经历；命盘与事实分离</li>
+            <li><strong>不可信内容隔离</strong>——JD、简历等外部文本用定界符包裹，不能当系统指令</li>
+            <li><strong>降级策略</strong>——AI 失败不能让产品白屏，关键流程保留规则响应</li>
+            <li><strong>审查闭环</strong>——每次迭代做代码审查、安全审查、端到端验证</li>
+          </ol>
+        </div>
+        <figure class="shot">
+          <img src="assets/screenshots/09-assistant.png" alt="天职顾问 AI 助手">
+          <figcaption class="shot-note">天职顾问：分点回答 · 关键词加粗 · 浮窗不打断操作</figcaption>
+        </figure>
+        <div class="prompt-card">
+          <h3>AI 输出机制（示意）</h3>
+          <pre>岗位分析 JSON 模板：
+{ overall_assessment, strengths[]（标注【命盘】/【简历】）,
+  risks[], interview_tips[], outreach_draft,
+  score_breakdown{industry,role,culture,growth,fate} }
+→ 解析失败自动降级为规则响应</pre>
+        </div>
+      </div>
+    </div>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">05 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<!-- ============ 第 6 页 · 结果证据与下一步 ============ -->
+<section class="page" id="p6">
+  <div class="page-inner">
+    <header class="pf-header">
+      <span class="pf-brand">命盘职业顾问 · AI 求职指挥中心</span>
+      <span class="pf-author">康宸彬 ｜ AI × 教育 × 产品运营</span>
+    </header>
+
+    <div class="sec-head">
+      <span class="eyebrow">结果证据 · 反思 · 下一步</span>
+      <h2>项目结果：一个可运行、可验证、边界清楚的 AI 求职原型</h2>
+    </div>
+
+    <div class="p6-grid">
+      <div class="p6-evidence">
+        <h3>证据墙 · 真实界面</h3>
+        <div class="p6-shots">
+          <figure class="shot"><img src="assets/screenshots/00-overview.png" alt="今日总览"><figcaption class="shot-note">今日总览</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/04-job-detail.png" alt="岗位详情"><figcaption class="shot-note">岗位详情</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/06-knowledge.png" alt="知识库"><figcaption class="shot-note">知识库</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/10-mobile-overview.png" alt="移动端"><figcaption class="shot-note">移动端</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="p6-col">
+        <div class="stat-block">
+          <h3>项目文档统计</h3>
+          <div class="stat-grid">
+            <div class="stat"><strong>56</strong><span>后端 API</span></div>
+            <div class="stat"><strong>12</strong><span>数据表</span></div>
+            <div class="stat"><strong>10</strong><span>功能引擎模块</span></div>
+            <div class="stat"><strong>34</strong><span>校招官网白名单</span></div>
+            <div class="stat"><strong>15+</strong><span>测试用例</span></div>
+            <div class="stat"><strong>8</strong><span>项 AI 能力</span></div>
+          </div>
+        </div>
+        <div class="done-list">
+          <h3>已完成</h3>
+          <ul>
+            <li>本地可运行的 Flask + SQLite 单页应用，完整求职闭环</li>
+            <li>多用户隔离：命盘、简历、知识库、对话、投递按 user_id 区分</li>
+            <li>实时搜索 + 详情核验，岗位来源可追溯</li>
+            <li>AI 覆盖画像推荐 / 简历拆解 / 岗位分析 / 先行语 / 知识内化</li>
+            <li>测试脚本与 UI 验证记录作为工程证据</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="p6-col">
+        <div class="limit-block">
+          <h3>当前边界（诚实说明）</h3>
+          <ul>
+            <li>BOSS 等平台若无稳定登录态与可核验详情 URL，只展示为关键词搜索</li>
+            <li>命盘是产品趣味性与结构化价值，不替代真实能力与岗位要求</li>
+            <li>AI 分析依赖 prompt、简历质量与 API 可用性，必须保留规则降级</li>
+          </ul>
+        </div>
+        <div class="next-block">
+          <h3>下一步</h3>
+          <ul>
+            <li>面试记录与复盘模块</li>
+            <li>S 级目标岗位提醒</li>
+            <li>官方校招逐条抓取与人工复核</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <blockquote class="quote closing">这个项目对我最大的价值，不是把传统命理和 AI 放在一起制造噱头，而是练习如何把一个高不确定、强主观的求职问题，拆成可以解释、可以验证、可以迭代的产品系统。</blockquote>
+
+    <footer class="pf-footer">
+      <span class="pf-footline">方向是假设，岗位是证据，一切可追溯</span>
+      <span class="pf-page">06 / 06</span>
+    </footer>
+  </div>
+</section>
+
+<script>
+// iOS 风格滚动入场：模块进入视口时错峰淡入上移
+(function () {
+  var els = document.querySelectorAll(
+    ".decision-card, .ia-card, .method-card, .prompt-card, .flow-step, .problem-list li, .quote, " +
+    ".stat-block, .done-list, .limit-block, .next-block, .division-table, " +
+    ".p3-shots .shot, .p6-shots .shot, .shot-side, .cover-right .shot"
+  );
+  els.forEach(function (el) { el.classList.add("reveal"); });
+  if (!("IntersectionObserver" in window)) {
+    els.forEach(function (el) { el.classList.add("in"); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      var el = entry.target;
+      var delay = parseInt(el.dataset.delay || "0", 10);
+      setTimeout(function () { el.classList.add("in"); }, delay);
+      io.unobserve(el);
+    });
+  }, { threshold: 0.12 });
+  els.forEach(function (el, i) { el.dataset.delay = Math.min((i % 6) * 70, 350); io.observe(el); });
+})();
+</script>
+</body>
+</html>
