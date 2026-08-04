@@ -1,6 +1,14 @@
 # 命盘职业顾问 Career Command Center
 
+![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-3.x-000000?logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-3-003B57?logo=sqlite&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/AI-DeepSeek-4D6BFE)
+![License](https://img.shields.io/badge/license-MIT-97CA00)
+
 > **用命盘生成职业方向假设，用真实岗位和简历证据验证求职决策**
+
+> **🎨 在线作品集：https://spoonkeeper.github.io/mingpan-career/**
 
 一个面向应届生与 1-3 年求职者的 AI 职业指挥中心：从认识自己、确认方向、核验岗位，到生成投递先行语和沉淀求职知识。
 
